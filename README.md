@@ -1,11 +1,6 @@
 # EXPERIMENT--01-ALP-FOR-8086
-Name :
-Roll no 
-Date of experiment :
-
-
-
-
+## Name : GOKUL S
+## Roll no : 212224240045
 
 ## Aim: To Write and execute ALP on fundamental arithmetic and logical operations
 ## Components required: 8086  emulator 
@@ -14,94 +9,32 @@ Running The Emulator (emu8086) Intro 8086 Microprocessor Emulator, also known as
 
 
  ## Running the Emulator :
-1.	Download and install emu8086 (www.emu8086.com) It is usually installed in C:\EMU8086 subfolder in the “Windows” directory
-2.	  Run  emu8086 icon (on the desktop or in the c:\EMU8086 folder of window) It has green color 
- 
- 
-3.		write the code for the appropriate program for ADDITION,SUBTRACTION, MULTIPLICATION,  DIVISION operations 
-
-4.	 Compile the program and check for the errors 
-5.	Run (once there is no syntax error) 
-
-6.	Click OK to see/view the output of your program on the Emulator screen. 
-
-
-7.	After running the program, another menu screen will be displayed, where you have the option to “View” symbol table,
-8.	 
-
-
-![image](https://user-images.githubusercontent.com/36288975/189273263-d65baae9-4b8f-4723-afb3-c0ffa4052b04.png)
+ORG 100H
+Mov ax,[1100H]
+MOV bx,[1102H]
+AND ax,bx
+MOV [1200H],ax
+HLT
+```
+## Output
+<img width="632" height="446" alt="Screenshot 2026-07-23 085312" src="https://github.com/user-attachments/assets/946965d3-ab52-46ee-979b-776fc97e365c" />
 
 
 
+## OR of 8 bit numbers ALP
+```assembly
+ORG 100H
+Mov ax,[1100H]
+MOV bx,[1102H]
+OR ax,bx
+MOV [1200H],ax
+HLT
+```
+## Output
+<img width="627" height="449" alt="Screenshot 2026-07-23 084258" src="https://github.com/user-attachments/assets/7a51a6be-63a4-40ec-97bf-80e4ce1345a3" />
 
 
 
-
-
-
-
-
-9.	Click on emulate to start emulation 
-
-
-
-
-
-
-
-
-![image](https://user-images.githubusercontent.com/36288975/189273273-9bb36ec1-e2e8-4892-8d35-37707332bfdc.png)
-
-
-
-
-
-
-
-
-10.	If no errors are found click on run the program and check the status of various flags in the flags tab as shown below 
-
-
-
-
-
-
-![image](https://user-images.githubusercontent.com/36288975/189273277-113a2a33-4a40-4ff8-95a5-ecd3a1f504fe.png)
-
-
-
-
-
-
-
-## Programs for arithmetic  operations
-
-## Addition  of 8 bit ALP 
-
-
-
-## Output  
- 
-## Subtraction   of 8 bit numbers  ALP 
- 
-## Output  
-## Multiplication alp 
- ## Output  
-
-
-## Division alp 
-
-## Output  
-
-
-## Result :
- 
-
-
-
-
-
-
-
-
+## NOT of 8 bit number ALP
+```assembly
+ORG 100H
