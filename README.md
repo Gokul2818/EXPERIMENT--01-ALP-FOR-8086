@@ -15,11 +15,6 @@ MOV bx,[1102H]
 AND ax,bx
 MOV [1200H],ax
 HLT
-```
-## Output
-<img width="632" height="446" alt="Screenshot 2026-07-23 085312" src="https://github.com/user-attachments/assets/946965d3-ab52-46ee-979b-776fc97e365c" />
-
-
 
 ## OR of 8 bit numbers ALP
 ```assembly
