@@ -38,3 +38,31 @@ HLT
 ## NOT of 8 bit number ALP
 ```assembly
 ORG 100H
+Mov ax,[1100H]
+NOT ax
+MOV [1200H],ax
+HLT
+```
+## Output
+<img width="630" height="449" alt="Screenshot 2026-07-23 085701" src="https://github.com/user-attachments/assets/cb3e9336-ad51-47a7-93db-cf6f955f4e56" />
+
+
+
+## XOR of 8 bit number ALP
+```assembly
+ORG 100H
+Mov ax,[1100H]
+MOV bx,[1102H]
+XOR ax,bx
+MOV [1200H],ax
+HLT
+```
+
+## Output
+<img width="631" height="448" alt="Screenshot 2026-07-23 085411" src="https://github.com/user-attachments/assets/5edb4e52-f711-4435-9529-efe8226a6d22" />
+
+
+
+## Result :
+
+The execution of ALP on fundamental arithmetic and logical operations is successfully completed.
